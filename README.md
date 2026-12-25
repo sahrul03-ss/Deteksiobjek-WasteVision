@@ -1,4 +1,4 @@
-# wastevision_ai
+# wastevision
 
 A new Flutter project.
 

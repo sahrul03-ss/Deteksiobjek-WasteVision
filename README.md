@@ -3,7 +3,7 @@
 A new Flutter project.
 
 ## Getting Started
-# WasteVision AI
+# WasteVision
 
 Aplikasi Android untuk **deteksi dan klasifikasi jenis sampah** dari foto kamera atau galeri, memakai **YOLOv8n** yang dijalankan langsung di ponsel (TensorFlow Lite, tanpa internet).
 
@@ -47,8 +47,7 @@ Dataset tidak disertakan di repository ini karena ukurannya besar. Skrip penyiap
 
 Kelas terbaik: METAL dan BIODEGRADABLE. Kelas terlemah pada data uji: GLASS. Pembahasan lengkap ada di laporan.
 
-## Tangkapan layar
-<!-- Tambahkan gambar: Dashboard, Kamera, Hasil Deteksi, Riwayat, Analitik -->
+
 
 ## Cara menjalankan
 Prasyarat: Flutter SDK, perangkat Android (atau emulator) dengan USB debugging.

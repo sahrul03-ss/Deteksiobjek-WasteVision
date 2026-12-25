@@ -1,0 +1,6 @@
+﻿path: /content/dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names: ['BIODEGRADABLE', 'CARDBOARD', 'GLASS', 'METAL', 'PAPER', 'PLASTIC']

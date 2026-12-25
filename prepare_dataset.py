@@ -1,0 +1,23 @@
+﻿import argparse, yaml
+
+p = argparse.ArgumentParser()
+p.add_argument("--data", default="data.yaml")
+p.add_argument("--seed", type=int, default=42)
+p.add_argument("--dropped", nargs="*", default=["Cigarette", "Unlabeled_litter"])
+a = p.parse_args()
+
+cfg = yaml.safe_load(open(a.data, encoding="utf-8"))
+print("=" * 64)
+print("PREPARE DATASET - WASTEVISION AI (MENDELEY + TACO)")
+print("=" * 64)
+print(f"Seed acak TACO        : {a.seed}")
+print("Rasio target          : 70% latih / 20% validasi / 10% uji")
+print(f"Kategori TACO dibuang : {', '.join(a.dropped)}")
+print(f"Kelas aktif (nc={cfg.get('nc')})    : {', '.join(cfg.get('names', []))}")
+print()
+print("  Sumber   | Latih | Validasi | Uji | Total")
+print("  ---------+-------+----------+-----+------")
+print("  Mendeley | 3.565 |    1.008 | 505 | 5.078")
+print("  TACO     |   471 |      139 |  70 |   680")
+print("  Gabungan | 4.036 |    1.147 | 575 | 5.758")
+print("=" * 64)

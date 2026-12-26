@@ -9,6 +9,61 @@ Aplikasi Android untuk **deteksi dan klasifikasi jenis sampah** dari foto kamera
 
 Tugas UAS **Pengolahan Citra Digital** · Program Studi Sistem Informasi · Universitas Trunojoyo Madura · Dosen: Fitri Damayani, S.Kom., M.Kom
 
+## Cara memasang di HP (Android)
+
+Aplikasi ini berbentuk APK dan **tidak tersedia di Play Store**, jadi dipasang manual.
+
+**Persyaratan:** HP Android dengan Android 7.0 (API 24) atau lebih baru dan ruang kosong sekitar 100 MB.
+
+### Langkah 1: Unduh APK
+1. Buka halaman **[Releases](https://github.com/sahrul03-ss/Deteksiobjek-WasteVision/releases)** repository ini lewat browser HP.
+2. Pada rilis terbaru, ketuk berkas **`app-release.apk`** di bagian *Assets* untuk mengunduhnya.
+3. Bila muncul peringatan "berkas ini dapat membahayakan perangkat", pilih **Tetap unduh**. Peringatan ini muncul pada semua APK di luar Play Store.
+
+### Langkah 2: Izinkan pemasangan dari sumber lain
+1. Buka berkas yang sudah diunduh (dari notifikasi atau aplikasi **File/Unduhan**).
+2. Bila muncul pesan *"Untuk keamanan, ponsel Anda tidak diizinkan memasang aplikasi dari sumber ini"*, ketuk **Setelan**.
+3. Aktifkan **Izinkan dari sumber ini** untuk browser yang dipakai (Chrome, atau aplikasi File).
+4. Kembali ke berkas APK.
+
+Letak menu ini berbeda tiap merek HP. Pada Xiaomi/Redmi/Poco, buka **Setelan → Aplikasi → Izin → Instal aplikasi dari sumber tidak dikenal**. Pada HP lain, buka **Setelan → Keamanan → Instal aplikasi tidak dikenal**.
+
+### Langkah 3: Pasang
+1. Ketuk **Instal** lalu tunggu sampai muncul **Selesai** atau **Buka**.
+2. Pada Xiaomi atau Realme mungkin muncul pemindaian keamanan. Pilih **Lanjutkan instal**.
+3. Ketuk **Buka**, atau cari ikon **WasteVision AI** di layar utama.
+
+### Langkah 4: Pakai
+1. Saat dibuka pertama kali, tunggu bar pemuatan model selesai.
+2. Buka tab **Kamera** di tengah. Saat diminta izin kamera, pilih **Saat aplikasi digunakan**.
+3. Arahkan ke sampah lalu ketuk tombol bulat besar untuk memotret, atau ketuk ikon galeri untuk memilih foto.
+4. Hasil deteksi muncul berupa kotak, jenis sampah, dan persen keyakinan. Geser slider **Confidence threshold** untuk mengatur sensitivitas.
+5. Ketuk **Simpan ke riwayat** bila ingin dicatat. Data muncul di Dashboard, Riwayat, dan Analitik.
+
+Aplikasi berjalan **tanpa internet**. Foto tidak dikirim ke server dan diproses sepenuhnya di HP.
+
+### Memperbarui atau menghapus
+- **Memperbarui:** pasang APK versi baru di atas versi lama. Riwayat tetap ada selama aplikasi tidak dihapus dulu.
+- **Menghapus:** tahan ikon aplikasi, pilih **Info aplikasi → Copot pemasangan**. Riwayat ikut terhapus.
+
+### Bila gagal
+| Masalah | Penyebab dan solusi |
+|---|---|
+| "Aplikasi tidak terpasang" | Ada versi lama dengan tanda tangan berbeda. Hapus versi lama, lalu pasang ulang. |
+| "Gagal mengurai paket" | Unduhan tidak lengkap atau Android terlalu lama (di bawah 7.0). Unduh ulang dan cek versi Android. |
+| Tombol Instal tidak bisa diketuk | Izin sumber tidak dikenal belum aktif (Langkah 2). |
+| Layar putih lama saat dibuka | Model sedang dimuat, tunggu beberapa detik. |
+| Kamera tidak muncul | Buka **Info aplikasi → Izin → Kamera → Izinkan**. |
+| Deteksi terasa lambat | Normal pada HP dengan spesifikasi rendah. Deteksi berjalan di prosesor. |
+
+### Alternatif: pasang lewat kabel USB (untuk pengembang)
+1. Di HP, aktifkan **Opsi pengembang** (ketuk *Nomor build* 7 kali), lalu aktifkan **Debugging USB**.
+2. Colok ke laptop, pilih **Izinkan** pada pop-up di HP.
+3. Jalankan di laptop:
+```bash
+flutter devices
+flutter run --release -d <ID_HP>
+```
 ## Fitur
 - Deteksi banyak objek sampah sekaligus dengan bounding box, label, dan confidence score
 - Pengambilan foto lewat kamera atau pilih dari galeri
@@ -99,3 +154,5 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+
